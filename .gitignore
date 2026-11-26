@@ -1,0 +1,41 @@
+*.py[cod]
+*.html
+*.png
+_version.py
+
+*.egg-info
+.eggs/*
+__pycache__/*
+dist/*
+
+.coverage
+.coverage.*
+htmlcov/*
+
+doc/build/*
+build/*
+
+.idea/*
+.vscode/
+
+**/.ipynb_checkpoints
+*~*
+
+.venv/
+
+# Local data
+BTCUSDT_4h.csv
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Local market data
+BTCUSDT_4h*.csv
+
+# Local backups
+app_backup.py
